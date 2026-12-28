@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-breeze.svg" alt="Animated night sky banner with breeze" width="100%" />
+<img src="./assets/banner-breeze.svg" alt="Moonlit night banner with gentle breeze" width="100%" />
 
 <br /><br />
 
@@ -8,29 +8,31 @@
 
 <p><sub><code>ＳＡＲＴＨＡＫ &nbsp;ＢＨＵＪＢＡＬ &nbsp;·&nbsp; @ＲＥＡＬＴＥＪ &nbsp;·&nbsp; ＰＵＮＥ， &nbsp;ＩＮＤＩＡ</code></sub></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&style=italic&weight=600&size=22&duration=3500&pause=1200&color=E0A96D&center=true&vCenter=true&width=640&lines=Exploring+ideas.+Understanding+systems.+Building+things+that+matter.;Turning+curiosity+into+practical%2C+connected+systems." alt="Editorial tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&style=italic&weight=600&size=22&duration=3500&pause=1200&color=E8BC7B&background=0B0C0B00&center=true&vCenter=true&width=640&lines=Exploring+ideas.+Understanding+systems.+Building+things+that+matter.;Turning+curiosity+into+practical%2C+connected+systems." alt="Editorial tagline" />
 <br />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=8FA876&center=true&vCenter=true&width=540&lines=Computer+Engineering+Student;Aspiring+Full+Stack+Developer;Exploring+AI%2C+IoT+%26+Automation;Learning+by+Building" alt="Role introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=6C7C55&background=0B0C0B00&center=true&vCenter=true&width=540&lines=Computer+Engineering+Student;Aspiring+Full+Stack+Developer;Exploring+AI%2C+IoT+%26+Automation;Learning+by+Building" alt="Role introduction" />
 
 <br />
 
 <p>
   <a href="https://github.com/realtej">
-    <img src="https://img.shields.io/badge/GitHub-realtej-1C211E?style=flat-square&logo=github&logoColor=E0A96D" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-realtej-1B1E1A?style=flat-square&logo=github&logoColor=E8BC7B" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Pune%2C%20Maharashtra-India-4B5E3C?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/JSPM%20Polytechnic-2024%E2%80%932027-A63A3A?style=flat-square" alt="Education" />
+  <img src="https://img.shields.io/badge/Pune%2C%20Maharashtra-India-556442?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/JSPM%20Polytechnic-2024%E2%80%932027-9B2226?style=flat-square" alt="Education" />
 </p>
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
 ## 𝐴𝑏𝑜𝑢𝑡 𝑀𝑒
 
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="64%" valign="top">
       <p>
         I'm a Computer Engineering student at <b>JSPM's Jayawantrao Sawant Polytechnic</b> (<code>2024–2027</code>) in Pune, India, focused on understanding how software, hardware, and intelligence work together to solve practical problems.
       </p>
@@ -46,18 +48,20 @@
         <li><b>T.H.E.I.A</b> — Windows-first personal AI assistant</li>
       </ul>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="./assets/pixel-desk.jpg" alt="Cozy pixel art developer desk" width="100%" />
+    <td width="36%" align="center" valign="middle">
+      <img src="./assets/avatar.jpg" alt="Sarthak Bhujbal portrait" width="100%" />
     </td>
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
 ## 𝑇𝑒𝑐ℎ 𝑆𝑡𝑎𝑐𝑘
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,py,c,cpp,html,css,react,spring,mysql,androidstudio,git,github,vscode,idea,postman&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,js,py,c,cpp,html,css,react,spring,mysql,androidstudio,git,github,vscode,idea,postman&perline=8&theme=dark" alt="Tech Stack" />
 </div>
 
 <br />
@@ -73,7 +77,9 @@
 | **Tools & Platforms** | <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Visual Studio Code</kbd> <kbd>IntelliJ IDEA</kbd> <kbd>Android Studio</kbd> <kbd>Postman</kbd> <kbd>MySQL Workbench</kbd> |
 | **Desktop Development** | <kbd>React</kbd> <kbd>Python</kbd> <kbd>C++</kbd> |
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
 ## 𝐹𝑒𝑎𝑡𝑢𝑟𝑒𝑑 𝑃𝑟𝑜𝑗𝑒𝑐𝑡𝑠
 
@@ -99,29 +105,33 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
 ## 𝐶𝑜𝑛𝑡𝑟𝑖𝑏𝑢𝑡𝑖𝑜𝑛𝑠
 
 <div align="center">
   <a href="https://github.com/realtej">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=0d1117&color=E0A96D&line=A63A3A&point=F2C57C&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=0B0C0B&color=E8BC7B&line=9B2226&point=F4CE93&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
   </a>
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
 ## 𝐶𝑜𝑛𝑛𝑒𝑐𝑡 𝑊𝑖𝑡ℎ 𝑀𝑒
 
 <div align="center">
   <a href="https://github.com/realtej" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-1C211E?style=for-the-badge&logo=github&logoColor=E0A96D" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-1B1E1A?style=for-the-badge&logo=github&logoColor=E8BC7B" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/sarthakbhujbal" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-4B5E3C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-556442?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/tej_theysay" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-A63A3A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-9B2226?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 
   <br /><br />
