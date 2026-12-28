@@ -3,67 +3,61 @@
 
   <br /><br />
 
-  <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="340" />
-
+  <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="320" />
   <br />
+  <img src="./assets/realtej-verified.svg" alt="realtej verified" width="175" />
+
+  <br /><br />
 
   <a href="https://github.com/realtej?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/realtej&query=$.public_repos&label=REPOS&style=for-the-badge&color=111111&labelColor=B91C1C&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/realtej&query=$.public_repos&label=REPOS&style=for-the-badge&color=050505&labelColor=7F1D1D&logo=github&logoColor=white" alt="Repos" />
   </a>
   &nbsp;
   <a href="https://github.com/realtej?tab=followers">
-    <img src="https://img.shields.io/github/followers/realtej?label=FOLLOWERS&style=for-the-badge&color=111111&labelColor=B91C1C&logo=github&logoColor=white" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/realtej?label=FOLLOWERS&style=for-the-badge&color=050505&labelColor=7F1D1D&logo=github&logoColor=white" alt="Followers" />
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=realtej&label=VIEWS&style=for-the-badge&color=111111&labelColor=B91C1C" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=realtej&label=VIEWS&style=for-the-badge&color=050505&labelColor=7F1D1D" alt="Profile Views" />
 </div>
 
 <br />
 
 <img align="left" width="230" src="./assets/spider-emblem.png" alt="Spider Tribute Emblem" />
 
-<h3 align="center">Who Am I?</h3>
+<h3>🕸️ Who Am I?</h3>
 
-I'm **Sarthak Bhujbal** (`@realtej`), a Computer Engineering student at **JSPM's Jayawantrao Sawant Polytechnic** (`2024–2027`) in Pune, India, working toward becoming a **Full Stack Developer**.
+Hey! I'm **Sarthak Bhujbal** (`@realtej`), a Computer Engineering student at **JSPM's Jayawantrao Sawant Polytechnic** (`2024–2027`), based in Pune, India.
 
-I don't want to just collect technologies—I want to understand how they fit together and use them to turn ideas into practical systems. My work spans web applications (`React`, `JavaScript`, `HTML5`, `CSS3`), backend engineering (`Java`, `Spring Boot`, `Spring Security`, `Spring Data JPA`, `REST APIs`, `WebSockets`, `JWT`), databases (`MySQL`, `SQL`), mobile (`Android`, `Java`), and `AI / ML` (`Python`, `Computer Vision`, `YOLO`).
+Just a curious mind with a keyboard, too many ideas, and an unhealthy habit of wondering, *"What if I built that myself?"*
 
-Right now, I'm building **CartVia** (a smart grocery-shopping and automated checkout ecosystem combining Android, Spring Boot, MySQL, and ESP32/IoT) and **T.H.E.I.A** (a Windows-first personal AI assistant built with Python, C++, React, TypeScript, and Electron).
+I enjoy figuring out how things work, experimenting with technology, and turning random ideas into something real. From writing code and designing interfaces to exploring AI, automation, and connected hardware, I'm always chasing the next interesting problem.
+
+**T.H.E.I.A** — *A personal AI assistant.*
+
+When I'm not buried in code, you'll probably find me exploring photography, watching films, messing around with filmmaking ideas, experimenting with 3D, or dreaming up worlds that could become games.
+
+#### A Little More About Me
+- Curious about how things work behind the scenes.
+- Enjoy building things more than just talking about building them.
+- Interested in the intersection of software, AI, and hardware.
+- Believe debugging is just problem-solving with extra emotional damage.
+- Constantly learning, experimenting, and occasionally breaking things in the process.
+
+*Still figuring things out, one experiment at a time. Because the best ideas are usually the ones you actually build.*
 
 <br clear="both" />
 
 <div align="center">
-  <img src="./assets/realtej-verified.svg" alt="realtej verified" width="190" />
-  <br />
   <a href="https://github.com/realtej" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GITHUB-B91C1C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-09090B?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="GitHub" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/sarthakbhujbal" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LINKEDIN-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-7F1D1D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/tej_theysay" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/INSTAGRAM-B91C1C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
-
-<br />
-
-<img align="right" width="135" src="./assets/i-design.svg" alt="I DESIGN" />
-
-> [!CAUTION]
-> Code is never finished, it only gets better.
->
-> What you see here is built with curiosity, systems thinking, and persistence.
-
-<br clear="both" />
-
-<h2 align="center">My Contributions</h2>
-
-<div align="center">
-  <a href="https://github.com/realtej">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=0d1117&color=FFFFFF&line=B91C1C&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-09090B?style=for-the-badge&logo=instagram&logoColor=E5E7EB" alt="Instagram" />
   </a>
 </div>
 
@@ -71,32 +65,78 @@ Right now, I'm building **CartVia** (a smart grocery-shopping and automated chec
 
 <table>
   <tr>
-    <td width="46%" valign="top" align="center">
-      <h3>My Tech Stack</h3>
+    <td>
+      <img src="./assets/caution-spider.png" width="22" align="absmiddle" alt="Caution Spider Badge" />
+      <b>&nbsp;Caution</b>
+      <br /><br />
+      <i>"I sense a bug in the vicinity."</i>
       <br />
-      <img src="https://skillicons.dev/icons?i=java,js,py,c,cpp,html,css,react,spring,mysql,androidstudio,git,github,vscode,idea,postman&perline=5&theme=dark" alt="Tech Stack" />
-      <br /><br />
-      <sub>
-        <b>Mobile:</b> Android, Java, Android Studio<br />
-        <b>Backend:</b> Spring Boot, Security, JPA, REST, WebSockets, JWT<br />
-        <b>AI / ML:</b> Python, ML, Computer Vision, YOLO<br />
-        <b>Desktop &amp; DB:</b> React, Python, C++, MySQL, SQL
-      </sub>
-    </td>
-    <td width="54%" valign="top" align="center">
-      <a href="https://github.com/realtej/T.H.E.I.A">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=realtej&repo=T.H.E.I.A&bg_color=B91C1C&title_color=FFFFFF&text_color=F3F4F6&icon_color=FFFFFF&hide_border=true" width="100%" alt="T.H.E.I.A" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/realtej/Cartvia-Application">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=realtej&repo=Cartvia-Application&bg_color=111111&title_color=FFFFFF&text_color=D1D5DB&icon_color=B91C1C&border_color=30363d" width="100%" alt="CartVia" />
-      </a>
-      <br /><br />
-      <img src="https://streak-stats.demolab.com?user=realtej&theme=dark&background=0d1117&border=30363d&ring=B91C1C&fire=FFFFFF&currStreakLabel=B91C1C&sideNums=FFFFFF&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
+      <sub>Code is never finished, it only gets better — built with curiosity, systems thinking, and persistence.</sub>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <sub>Learning beyond the basics. Building beyond the ordinary.</sub>
-</p>
+<br />
+
+<h2 align="center">My Contributions</h2>
+
+<div align="center">
+  <a href="https://github.com/realtej">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=050505&color=71717A&line=7F1D1D&point=B91C1C&area=true&area_color=7F1D1D&hide_border=true" width="100%" alt="Contribution Graph" />
+  </a>
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="56%" valign="top" align="center">
+      <h3>My Tech Stack</h3>
+      <br />
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=java&theme=dark" width="42" height="42" alt="Java" title="Java" />
+        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="42" height="42" alt="JavaScript" title="JavaScript" />
+        <img src="https://skillicons.dev/icons?i=py&theme=dark" width="42" height="42" alt="Python" title="Python" />
+        <img src="https://skillicons.dev/icons?i=c&theme=dark" width="42" height="42" alt="C" title="C" />
+        <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="42" height="42" alt="C++" title="C++" />
+        <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="42" height="42" alt="Kotlin" title="Kotlin" />
+        <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="42" height="42" alt="TypeScript" title="TypeScript" />
+        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="42" height="42" alt="HTML5" title="HTML5" />
+        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="42" height="42" alt="CSS3" title="CSS3" />
+        <img src="https://skillicons.dev/icons?i=react&theme=dark" width="42" height="42" alt="React.js" title="React.js" />
+        <img src="https://skillicons.dev/icons?i=angular&theme=dark" width="42" height="42" alt="Angular" title="Angular" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="42" height="42" alt="AngularJS" title="AngularJS" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" width="42" height="42" alt="Jetpack Compose" title="Jetpack Compose" />
+        <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="42" height="42" alt="Spring Boot" title="Spring Boot" />
+        <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="42" height="42" alt="Node.js" title="Node.js" />
+        <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="42" height="42" alt="MySQL" title="MySQL" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="42" height="42" alt="SQL" title="SQL" />
+        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="42" height="42" alt="Visual Studio Code" title="Visual Studio Code" />
+        <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" width="42" height="42" alt="Visual Studio 2022" title="Visual Studio 2022" />
+        <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="42" height="42" alt="Android Studio" title="Android Studio" />
+        <img src="https://skillicons.dev/icons?i=idea&theme=dark" width="42" height="42" alt="IntelliJ IDEA" title="IntelliJ IDEA" />
+        <img src="https://skillicons.dev/icons?i=git&theme=dark" width="42" height="42" alt="Git" title="Git" />
+        <img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub" title="GitHub" />
+        <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="42" height="42" alt="Postman" title="Postman" />
+        <img src="https://skillicons.dev/icons?i=maven&theme=dark" width="42" height="42" alt="Maven" title="Maven" />
+        <img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="42" height="42" alt="Gradle" title="Gradle" />
+        <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="42" height="42" alt="Vite" title="Vite" />
+        <img src="https://skillicons.dev/icons?i=npm&theme=dark" width="42" height="42" alt="npm" title="npm" />
+        <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="42" height="42" alt="Figma" title="Figma" />
+        <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="42" height="42" alt="Draw.io" title="Draw.io" />
+        <img src="https://skillicons.dev/icons?i=unreal&theme=dark" width="42" height="42" alt="Unreal Engine" title="Unreal Engine" />
+        <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="42" height="42" alt="Unity" title="Unity" />
+        <img src="https://skillicons.dev/icons?i=blender&theme=dark" width="42" height="42" alt="Blender" title="Blender" />
+      </p>
+    </td>
+    <td width="44%" valign="middle" align="center">
+      <img src="https://streak-stats.demolab.com?user=realtej&theme=dark&background=050505&border=18181B&stroke=18181B&ring=7F1D1D&fire=991B1B&currStreakLabel=9CA3AF&sideLabels=71717A&dates=52525B&sideNums=D4D4D8&currStreakNum=E5E7EB" width="100%" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<div align="center">
+  <img src="./assets/linus-quote.svg" alt="Talk is cheap. Show me the code. - Linus Torvalds" width="620" />
+</div>
