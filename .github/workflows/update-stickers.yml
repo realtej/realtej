@@ -1,0 +1,76 @@
+name: Update Sticker Archive
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "stickers/**"
+      - ".github/workflows/update-stickers.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Rebuild STICKER ARCHIVE grid in README.md
+        run: |
+          python3 - << 'EOF'
+          import os, re
+
+          sticker_dir = "stickers"
+          exts = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
+          files = sorted(
+              f for f in os.listdir(sticker_dir)
+              if os.path.splitext(f)[1].lower() in exts
+          )
+
+          cols = 4
+          if not files:
+              grid = '<table width="100%"><tr><td align="center"><sub><code>ARCHIVE EMPTY — DROP FILES INTO /stickers</code></sub></td></tr></table>'
+          else:
+              rows = []
+              for i in range(0, len(files), cols):
+                  chunk = files[i:i + cols]
+                  cells = []
+                  for j, fname in enumerate(chunk):
+                      idx = f"{i + j + 1:02d}"
+                      label = os.path.splitext(fname)[0].upper()
+                      cells.append(
+                          f'    <td width="25%" align="center" valign="middle">\n'
+                          f'      <sub><code>[{idx}]</code></sub><br /><br />\n'
+                          f'      <img src="./stickers/{fname}" width="72" height="72" alt="{label}" /><br /><br />\n'
+                          f'      <sub><code>{label}</code></sub>\n'
+                          f'    </td>'
+                      )
+                  while len(cells) < cols:
+                      cells.append('    <td width="25%" align="center"><sub><code>[EMPTY]</code></sub></td>')
+                  rows.append("  <tr>\n" + "\n".join(cells) + "\n  </tr>")
+              grid = '<table width="100%">\n' + "\n".join(rows) + "\n</table>"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          pattern = r"<!-- STICKERS:START -->.*?<!-- STICKERS:END -->"
+          replacement = f"<!-- STICKERS:START -->\n{grid}\n<!-- STICKERS:END -->"
+          updated = re.sub(pattern, replacement, content, flags=re.DOTALL)
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          EOF
+
+      - name: Commit and push updated README.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update STICKER ARCHIVE index [skip ci]"
+            git push
+          fi
