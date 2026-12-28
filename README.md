@@ -3,7 +3,7 @@
 
   <br /><br />
 
-  <img src="./assets/realtej-jagged.jpg" alt="REALTEJ" width="340" />
+  <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="340" />
 
   <br />
 
@@ -20,7 +20,7 @@
 
 <br />
 
-<img align="left" width="230" src="./assets/spider-emblem.jpg" alt="Spider Tribute Emblem" />
+<img align="left" width="230" src="./assets/spider-emblem.png" alt="Spider Tribute Emblem" />
 
 <h3 align="center">Who Am I?</h3>
 
