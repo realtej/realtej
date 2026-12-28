@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.jpg" alt="Noir Spider-Man Banner" width="100%" />
+  <img src="./assets/web-banner.png" alt="Pixel Spiderweb Banner" width="100%" />
 
   <br /><br />
 
@@ -130,6 +130,8 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
       </p>
     </td>
     <td width="44%" valign="middle" align="center">
+      <img src="./assets/noir-cube.gif" alt="Spider-Man Noir Rubik's Cube" width="100%" />
+      <br /><br />
       <img src="https://streak-stats.demolab.com?user=realtej&theme=dark&background=050505&border=18181B&stroke=18181B&ring=7F1D1D&fire=991B1B&currStreakLabel=9CA3AF&sideLabels=71717A&dates=52525B&sideNums=D4D4D8&currStreakNum=E5E7EB" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
