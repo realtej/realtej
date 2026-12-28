@@ -1,22 +1,26 @@
 <div align="center">
-  <img src="./assets/banner-breeze.svg" alt="realtej banner" width="100%" />
+  <img src="./assets/web-banner.jpg" alt="Spiderweb Banner" width="100%" />
 
   <br /><br />
 
+  <img src="./assets/realtej-jagged.jpg" alt="REALTEJ" width="340" />
+
+  <br />
+
   <a href="https://github.com/realtej?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/realtej&query=$.public_repos&label=REPOS&style=for-the-badge&color=1B1E1A&labelColor=9B2226&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/realtej&query=$.public_repos&label=REPOS&style=for-the-badge&color=111111&labelColor=B91C1C&logo=github&logoColor=white" alt="Repos" />
   </a>
   &nbsp;
   <a href="https://github.com/realtej?tab=followers">
-    <img src="https://img.shields.io/github/followers/realtej?label=FOLLOWERS&style=for-the-badge&color=1B1E1A&labelColor=9B2226&logo=github&logoColor=white" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/realtej?label=FOLLOWERS&style=for-the-badge&color=111111&labelColor=B91C1C&logo=github&logoColor=white" alt="Followers" />
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=realtej&label=VIEWS&style=for-the-badge&color=1B1E1A&labelColor=9B2226" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=realtej&label=VIEWS&style=for-the-badge&color=111111&labelColor=B91C1C" alt="Profile Views" />
 </div>
 
 <br />
 
-<img align="left" width="240" src="./assets/avatar.jpg" alt="Sarthak Bhujbal" />
+<img align="left" width="230" src="./assets/spider-emblem.jpg" alt="Spider Tribute Emblem" />
 
 <h3 align="center">Who Am I?</h3>
 
@@ -29,34 +33,37 @@ Right now, I'm building **CartVia** (a smart grocery-shopping and automated chec
 <br clear="both" />
 
 <div align="center">
-  <p><b>You can Click here</b></p>
+  <img src="./assets/realtej-verified.svg" alt="realtej verified" width="190" />
+  <br />
   <a href="https://github.com/realtej" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GITHUB-9B2226?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-B91C1C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/sarthakbhujbal" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LINKEDIN-9B2226?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/tej_theysay" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/INSTAGRAM-9B2226?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-B91C1C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </div>
 
 <br />
+
+<img align="right" width="135" src="./assets/i-design.svg" alt="I DESIGN" />
 
 > [!CAUTION]
 > Code is never finished, it only gets better.
 >
 > What you see here is built with curiosity, systems thinking, and persistence.
 
-<br />
+<br clear="both" />
 
 <h2 align="center">My Contributions</h2>
 
 <div align="center">
   <a href="https://github.com/realtej">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=0d1117&color=E8BC7B&line=B91C1C&point=E8BC7B&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=0d1117&color=FFFFFF&line=B91C1C&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
   </a>
 </div>
 
@@ -78,14 +85,14 @@ Right now, I'm building **CartVia** (a smart grocery-shopping and automated chec
     </td>
     <td width="54%" valign="top" align="center">
       <a href="https://github.com/realtej/T.H.E.I.A">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=realtej&repo=T.H.E.I.A&bg_color=9B2226&title_color=FFFFFF&text_color=F5E6D3&icon_color=E8BC7B&hide_border=true" width="100%" alt="T.H.E.I.A" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=realtej&repo=T.H.E.I.A&bg_color=B91C1C&title_color=FFFFFF&text_color=F3F4F6&icon_color=FFFFFF&hide_border=true" width="100%" alt="T.H.E.I.A" />
       </a>
       <br /><br />
       <a href="https://github.com/realtej/Cartvia-Application">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=realtej&repo=Cartvia-Application&bg_color=161b22&title_color=E8BC7B&text_color=C9D1D9&icon_color=9B2226&border_color=30363d" width="100%" alt="CartVia" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=realtej&repo=Cartvia-Application&bg_color=111111&title_color=FFFFFF&text_color=D1D5DB&icon_color=B91C1C&border_color=30363d" width="100%" alt="CartVia" />
       </a>
       <br /><br />
-      <img src="https://streak-stats.demolab.com?user=realtej&theme=dark&background=0d1117&border=30363d&ring=B91C1C&fire=E8BC7B&currStreakLabel=E8BC7B&sideNums=FFFFFF&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
+      <img src="https://streak-stats.demolab.com?user=realtej&theme=dark&background=0d1117&border=30363d&ring=B91C1C&fire=FFFFFF&currStreakLabel=B91C1C&sideNums=FFFFFF&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
