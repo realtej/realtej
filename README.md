@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/web-banner.jpg" alt="Spiderweb Banner" width="100%" />
+  <img src="./assets/banner.jpg" alt="Noir Spider-Man Banner" width="100%" />
 
   <br /><br />
 
