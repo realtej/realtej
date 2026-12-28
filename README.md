@@ -123,6 +123,8 @@ I don't want to just learn a bunch of technologies. I want to understand how the
       </p>
     </td>
     <td width="44%" valign="middle" align="center">
+      <img src="./assets/account-stats.svg" width="100%" alt="Account Overview" />
+      <br />
       <img src="https://streak-stats.demolab.com?user=realtej&background=00000000&hide_border=true&stroke=27272A&ring=8B1E24&fire=E4E4E7&currStreakLabel=8B1E24&sideLabels=A1A1AA&dates=71717A&sideNums=E4E4E7&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
     </td>
   </tr>

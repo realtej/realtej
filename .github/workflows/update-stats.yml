@@ -1,0 +1,154 @@
+name: Update Account Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch account stats and rebuild SVG
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, urllib.request
+
+          token = os.environ["GH_TOKEN"]
+          query = """
+          query {
+            user(login: "realtej") {
+              repositories(ownerAffiliations: OWNER, first: 100) {
+                totalCount
+                nodes {
+                  stargazerCount
+                  languages(first: 5, orderBy: {field: SIZE, direction: DESC}) {
+                    edges { size node { name } }
+                  }
+                }
+              }
+              pullRequests { totalCount }
+              issues { totalCount }
+              followers { totalCount }
+              contributionsCollection {
+                totalCommitContributions
+                restrictedContributionsCount
+              }
+            }
+          }
+          """
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query}).encode("utf-8"),
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "realtej-stats-updater",
+              },
+          )
+          with urllib.request.urlopen(req) as resp:
+              data = json.loads(resp.read().decode("utf-8"))["data"]["user"]
+
+          repos = data["repositories"]["totalCount"]
+          stars = sum(n["stargazerCount"] for n in data["repositories"]["nodes"])
+          prs = data["pullRequests"]["totalCount"]
+          issues = data["issues"]["totalCount"]
+          followers = data["followers"]["totalCount"]
+          cc = data["contributionsCollection"]
+          commits = cc["totalCommitContributions"] + cc["restrictedContributionsCount"]
+
+          lang_sizes = {}
+          for n in data["repositories"]["nodes"]:
+              for edge in n["languages"]["edges"]:
+                  name = edge["node"]["name"]
+                  lang_sizes[name] = lang_sizes.get(name, 0) + edge["size"]
+
+          total_bytes = max(sum(lang_sizes.values()), 1)
+          sorted_langs = sorted(lang_sizes.items(), key=lambda x: x[1], reverse=True)
+          top5 = sorted_langs[:5]
+          other_bytes = sum(sz for _, sz in sorted_langs[5:])
+          items = [(name, sz / total_bytes) for name, sz in top5]
+          if other_bytes > 0:
+              items.append(("Other", other_bytes / total_bytes))
+
+          palette = ["#8B1E24", "#E4E4E7", "#71717A", "#B91C1C", "#3F3F46", "#52525B"]
+          bar_rects = []
+          x_cur = 16.0
+          for i, (name, frac) in enumerate(items):
+              w = round(frac * 388, 1)
+              bar_rects.append(f'    <rect x="{x_cur:.1f}" y="170" width="{w:.1f}" height="8" fill="{palette[i % len(palette)]}" />')
+              x_cur += w
+
+          legend = []
+          coords = [(22, 202), (226, 202), (22, 226), (226, 226), (22, 250), (226, 250)]
+          for i, (name, frac) in enumerate(items[:6]):
+              cx, cy = coords[i]
+              pct = f"{frac * 100:.1f}%"
+              legend.append(f'  <circle cx="{cx}" cy="{cy}" r="4" fill="{palette[i % len(palette)]}" />')
+              legend.append(f'  <text x="{cx + 10}" y="{cy + 4}" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="11.5">{name}</text>')
+              legend.append(f'  <text x="{cx + 86}" y="{cy + 4}" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">{pct}</text>')
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" width="100%" height="100%">
+  <text x="16" y="26" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.4">
+    Account Overview
+  </text>
+  <text x="404" y="26" text-anchor="end" fill="#8B1E24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
+    @realtej
+  </text>
+  <line x1="16" y1="38" x2="404" y2="38" stroke="#27272A" stroke-width="1" />
+
+  <text x="16" y="64" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Total Commits</text>
+  <text x="194" y="64" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">{commits}</text>
+
+  <text x="226" y="64" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Repositories</text>
+  <text x="404" y="64" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">{repos}</text>
+
+  <text x="16" y="90" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Pull Requests</text>
+  <text x="194" y="90" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">{prs}</text>
+
+  <text x="226" y="90" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Total Stars</text>
+  <text x="404" y="90" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">{stars}</text>
+
+  <text x="16" y="116" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Issues</text>
+  <text x="194" y="116" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">{issues}</text>
+
+  <text x="226" y="116" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Followers</text>
+  <text x="404" y="116" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">{followers}</text>
+
+  <line x1="16" y1="136" x2="404" y2="136" stroke="#27272A" stroke-width="1" />
+
+  <text x="16" y="158" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    Most Used Languages
+  </text>
+
+  <clipPath id="barClip">
+    <rect x="16" y="170" width="388" height="8" rx="4" />
+  </clipPath>
+  <g clip-path="url(#barClip)">
+{chr(10).join(bar_rects)}
+  </g>
+
+{chr(10).join(legend)}
+</svg>
+'''
+          with open("assets/account-stats.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
+          EOF
+
+      - name: Commit and push updated stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/account-stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update account stats SVG [skip ci]"
+            git push
+          fi
