@@ -5,7 +5,7 @@
 
   <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="320" />
   <br />
-  <img src="./assets/realtej-verified.svg" alt="realtej verified" width="175" />
+  <h3><img src="./assets/verified-tick.png" width="22" align="absmiddle" alt="Verified" />&nbsp;realtej</h3>
 
   <br /><br />
 
@@ -85,7 +85,7 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 
 <div align="center">
   <a href="https://github.com/realtej">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=050505&color=71717A&line=7F1D1D&point=B91C1C&area=true&area_color=7F1D1D&hide_border=true" width="100%" alt="Contribution Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=00000000&color=9CA3AF&line=B91C1C&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
   </a>
 </div>
 
@@ -133,7 +133,9 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
       </p>
     </td>
     <td width="44%" valign="middle" align="center">
-      <img src="https://streak-stats.demolab.com?user=realtej&theme=dark&background=050505&border=18181B&stroke=18181B&ring=7F1D1D&fire=991B1B&currStreakLabel=9CA3AF&sideLabels=71717A&dates=52525B&sideNums=D4D4D8&currStreakNum=E5E7EB" width="100%" alt="GitHub Streak" />
+      <img src="https://github-readme-stats.vercel.app/api?username=realtej&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=B91C1C&text_color=9CA3AF" width="100%" alt="GitHub Stats" />
+      <br />
+      <img src="https://streak-stats.demolab.com?user=realtej&background=00000000&hide_border=true&stroke=27272A&ring=B91C1C&fire=E5E7EB&currStreakLabel=B91C1C&sideLabels=9CA3AF&dates=71717A&sideNums=E5E7EB&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
