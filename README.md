@@ -1,28 +1,28 @@
 <div align="center">
-  <img src="./assets/web-banner.png" alt="Pixel Spiderweb Banner" width="100%" />
+  <img src="./assets/web-banner.png" alt="Abstract Web Banner" width="100%" />
 
   <br /><br />
 
-  <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="320" />
+  <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="300" />
 
   <br /><br />
 
   <a href="https://github.com/realtej?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/realtej&query=$.public_repos&label=REPOS&style=for-the-badge&color=050505&labelColor=7F1D1D&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/realtej&query=$.public_repos&label=REPOS&style=for-the-badge&color=09090B&labelColor=8B1E24&logo=github&logoColor=E4E4E7" alt="Repos" />
   </a>
   &nbsp;
   <a href="https://github.com/realtej?tab=followers">
-    <img src="https://img.shields.io/github/followers/realtej?label=FOLLOWERS&style=for-the-badge&color=050505&labelColor=7F1D1D&logo=github&logoColor=white" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/realtej?label=FOLLOWERS&style=for-the-badge&color=09090B&labelColor=8B1E24&logo=github&logoColor=E4E4E7" alt="Followers" />
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=realtej&label=VIEWS&style=for-the-badge&color=050505&labelColor=7F1D1D" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=realtej&label=VIEWS&style=for-the-badge&color=09090B&labelColor=8B1E24" alt="Profile Views" />
 </div>
 
 <br />
 
-<img align="left" width="230" src="./assets/spider-emblem.png" alt="Spider Tribute Emblem" />
+<img align="left" width="225" src="./assets/spider-emblem.png" alt="Geometric Spider Emblem" />
 
-<h3>🕸️ Who Am I?</h3>
+<h3>Who Am I?</h3>
 
 Hey! I'm **Sarthak Bhujbal** (`@realtej`), a Computer Engineering student at **JSPM's Jayawantrao Sawant Polytechnic** (`2024–2027`), based in Pune, India.
 
@@ -47,19 +47,19 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 
 <div align="center">
   <a href="https://github.com/realtej" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GITHUB-09090B?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-09090B?style=for-the-badge&logo=github&logoColor=E4E4E7" alt="GitHub" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/sarthakbhujbal" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LINKEDIN-7F1D1D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-8B1E24?style=for-the-badge&logo=linkedin&logoColor=E4E4E7" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/tej_theysay" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/INSTAGRAM-09090B?style=for-the-badge&logo=instagram&logoColor=E5E7EB" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-09090B?style=for-the-badge&logo=instagram&logoColor=E4E4E7" alt="Instagram" />
   </a>
   &nbsp;
   <a href="https://realrej-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/PORTFOLIO-7F1D1D?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-8B1E24?style=for-the-badge&logo=vercel&logoColor=E4E4E7" alt="Portfolio" />
   </a>
 </div>
 
@@ -68,7 +68,7 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 <table width="100%">
   <tr>
     <td>
-      <img src="./assets/caution-spider.png" width="22" align="absmiddle" alt="Caution Spider Badge" />
+      <img src="./assets/spider-motif.svg" width="20" align="absmiddle" alt="Spider Motif" />
       <b>&nbsp;Caution</b>
       <br /><br />
       <i>"I sense a bug in the vicinity."</i>
@@ -80,11 +80,11 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 
 <br />
 
-<h2 align="center">My Contributions</h2>
+<h3 align="center">My Contributions</h3>
 
 <div align="center">
   <a href="https://github.com/realtej">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=00000000&color=9CA3AF&line=B91C1C&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=00000000&color=A1A1AA&line=8B1E24&point=E4E4E7&area=true&area_color=450A0A&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
   </a>
 </div>
 
@@ -125,14 +125,14 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
         <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="42" height="42" alt="Vite" title="Vite" />
         <img src="https://skillicons.dev/icons?i=npm&theme=dark" width="42" height="42" alt="npm" title="npm" />
         <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="42" height="42" alt="Figma" title="Figma" />
-        <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="42" height="42" alt="Draw.io" title="Draw.io" />
+        <img src="https://cdn.simpleicons.org/diagramsdotnet/A1A1AA" width="42" height="42" alt="Draw.io" title="Draw.io" />
         <img src="https://skillicons.dev/icons?i=unreal&theme=dark" width="42" height="42" alt="Unreal Engine" title="Unreal Engine" />
         <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="42" height="42" alt="Unity" title="Unity" />
         <img src="https://skillicons.dev/icons?i=blender&theme=dark" width="42" height="42" alt="Blender" title="Blender" />
       </p>
     </td>
     <td width="44%" valign="middle" align="center">
-      <img src="https://streak-stats.demolab.com?user=realtej&background=00000000&hide_border=true&stroke=27272A&ring=B91C1C&fire=E5E7EB&currStreakLabel=B91C1C&sideLabels=9CA3AF&dates=71717A&sideNums=E5E7EB&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
+      <img src="https://streak-stats.demolab.com?user=realtej&background=00000000&hide_border=true&stroke=27272A&ring=8B1E24&fire=E4E4E7&currStreakLabel=8B1E24&sideLabels=A1A1AA&dates=71717A&sideNums=E4E4E7&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
