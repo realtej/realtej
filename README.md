@@ -20,9 +20,7 @@
 
 <br />
 
-<img align="left" width="225" src="./assets/spider-emblem.png" alt="Geometric Spider Emblem" />
-
-<h3>Who Am I?</h3>
+### Who Am I?
 
 Hey! I'm **Sarthak Bhujbal** (`@realtej`), a Computer Engineering student at **JSPM's Jayawantrao Sawant Polytechnic** (`2024–2027`), based in Pune, India.
 
@@ -30,20 +28,13 @@ Just a curious mind with a keyboard, too many ideas, and an unhealthy habit of w
 
 I enjoy figuring out how things work, experimenting with technology, and turning random ideas into something real. From writing code and designing interfaces to exploring AI, automation, and connected hardware, I'm always chasing the next interesting problem.
 
-<a href="https://github.com/realtej/T.H.E.I.A"><b>T.H.E.I.A</b></a> — <i>A personal AI assistant.</i>
+Beyond coding, I'm fascinated by **photography, filmmaking, movies, game development, and creative design**. I like exploring the intersection of technology and creativity, where an idea isn't just something you imagine but something you can actually build, experience, and share.
 
-When I'm not buried in code, you'll probably find me exploring photography, watching films, messing around with filmmaking ideas, experimenting with 3D, or dreaming up worlds that could become games.
+I'm still learning, breaking things, fixing them, and occasionally wondering why something worked before I touched it. Every project teaches me something new, and I believe the best way to understand a technology is to get your hands dirty and build something with it.
 
-#### A Little More About Me
-- Curious about how things work behind the scenes.
-- Enjoy building things more than just talking about building them.
-- Interested in the intersection of software, AI, and hardware.
-- Believe debugging is just problem-solving with extra emotional damage.
-- Constantly learning, experimenting, and occasionally breaking things in the process.
+I don't want to just learn a bunch of technologies. I want to understand how they connect, how systems work together, and how a simple idea can grow into something meaningful.
 
-*Still figuring things out, one experiment at a time. Because the best ideas are usually the ones you actually build.*
-
-<br clear="both" />
+**Always curious. Always experimenting. Always building.**
 
 <div align="center">
   <a href="https://github.com/realtej" target="_blank" rel="noopener noreferrer">
