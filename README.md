@@ -69,16 +69,13 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 
 <table>
   <tr>
-    <td width="58%" valign="middle">
+    <td>
       <img src="./assets/caution-spider.png" width="22" align="absmiddle" alt="Caution Spider Badge" />
       <b>&nbsp;Caution</b>
       <br /><br />
       <i>"I sense a bug in the vicinity."</i>
       <br />
       <sub>Code is never finished, it only gets better — built with curiosity, systems thinking, and persistence.</sub>
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="./assets/noir-cube.gif" alt="Spider-Man Noir solving Rubik's Cube" width="100%" />
     </td>
   </tr>
 </table>
@@ -137,8 +134,6 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
       </p>
     </td>
     <td width="44%" valign="middle" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=realtej&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=B91C1C&text_color=9CA3AF" width="100%" alt="GitHub Stats" />
-      <br />
       <img src="https://streak-stats.demolab.com?user=realtej&background=00000000&hide_border=true&stroke=27272A&ring=B91C1C&fire=E5E7EB&currStreakLabel=B91C1C&sideLabels=9CA3AF&dates=71717A&sideNums=E5E7EB&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
@@ -147,5 +142,6 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 <br />
 
 <div align="center">
-  <img src="./assets/linus-quote.svg" alt="Talk is cheap. Show me the code. - Linus Torvalds" width="620" />
+  <p><i>"Talk is cheap. Show me the code."</i></p>
+  <sub><b>— Linus Torvalds</b></sub>
 </div>
