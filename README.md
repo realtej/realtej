@@ -5,7 +5,7 @@
 
   <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="320" />
   <br />
-  <h3><img src="./assets/verified-tick.png" width="22" align="absmiddle" alt="Verified" />&nbsp;realtej</h3>
+  <h3>realtej&nbsp;<img src="./assets/verified-tick.png" width="20" align="absmiddle" alt="Verified" /></h3>
 
   <br /><br />
 
@@ -58,6 +58,10 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
   &nbsp;
   <a href="https://www.instagram.com/tej_theysay" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/INSTAGRAM-09090B?style=for-the-badge&logo=instagram&logoColor=E5E7EB" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="https://realrej-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7F1D1D?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </div>
 

@@ -1,8 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 110" width="100%" height="110">
-  <text x="380" y="54" text-anchor="middle" fill="#D4D4D8" font-family="'Brush Script MT', 'Segoe Script', 'Apple Chancery', 'Snell Roundhand', cursive" font-size="38" font-style="italic" letter-spacing="0.5">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 120" width="100%" height="120">
+  <defs>
+    <filter id="textGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <text x="410" y="58" text-anchor="middle" fill="#FFFFFF" filter="url(#textGlow)" font-family="'Brush Script MT', 'Segoe Script', 'Snell Roundhand', 'Apple Chancery', 'Lucida Handwriting', cursive" font-size="44" font-style="italic" letter-spacing="0.8">
     “Talk is cheap. Show me the code.”
   </text>
-  <text x="380" y="88" text-anchor="middle" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2.5">
+  <text x="410" y="96" text-anchor="middle" fill="#E5E7EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.5">
     — LINUS TORVALDS
   </text>
 </svg>
