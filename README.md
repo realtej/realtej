@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/pixel-banner.jpg" alt="Pixel art night landscape" width="100%" />
+
+<br /><br />
+
 <h1>𝓗𝓮𝔂, 𝓘'𝓶 𝓢𝓪𝓻𝓽𝓱𝓪𝓴!</h1>
 
 <p><b>Sarthak Bhujbal</b> · <code>@realtej</code> · Pune, India</p>
@@ -24,21 +28,21 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="60%" valign="top">
       <p>
         I'm a Computer Engineering student at <b>JSPM's Jayawantrao Sawant Polytechnic</b> (2024–2027) in Pune, India, focused on understanding how software, hardware, and intelligence work together to solve practical problems.
       </p>
       <p>
         I don't want to just collect technologies—I want to understand how they fit together and use them to turn ideas into practical systems. I learn by experimenting, building, breaking things, and shipping complete projects.
       </p>
-    </td>
-    <td width="42%" valign="top">
       <p><b>Currently Building</b></p>
       <ul>
         <li><b>CartVia</b> — Smart grocery-shopping &amp; automated checkout ecosystem</li>
         <li><b>T.H.E.I.A</b> — Windows-first personal AI assistant</li>
-        <li><b>Snake Species Identifier</b> — ML &amp; computer-vision experiment</li>
       </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/pixel-desk.jpg" alt="Cozy pixel art developer desk" width="100%" />
     </td>
   </tr>
 </table>
@@ -48,20 +52,21 @@
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css,react,spring,mysql,git,github,vscode,postman&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,js,py,c,cpp,html,css,react,spring,mysql,androidstudio,git,github,vscode,idea,postman&perline=8" alt="Tech Stack" />
 </div>
 
 <br />
 
-| Category | Technologies | Focus |
-| :--- | :--- | :--- |
-| **Programming** | Java, Python, C | Building with |
-| **Programming** | JavaScript, C++ | Learning & developing |
-| **Web & Frontend** | HTML5, CSS3, React | Fundamentals & building projects |
-| **Backend** | Spring Boot, Spring Security, Spring Data JPA | Learning |
-| **Backend Concepts** | REST APIs, WebSockets, JWT | Exploring & implementing |
-| **Databases & Tools** | MySQL, SQL, Git, GitHub, VS Code, Postman | Working with |
-| **Interests** | AI/ML, Computer Vision, IoT, Android, Automation | Exploring |
+| Category | Technologies |
+| :--- | :--- |
+| **Programming Languages** | Java, JavaScript, Python, C, C++, HTML5, CSS3 |
+| **Frontend Development** | React.js, JavaScript, HTML5, CSS3 |
+| **Backend Development** | Java, Spring Boot, Spring Security, Spring Data JPA, REST APIs, WebSockets, JWT Authentication |
+| **Databases** | MySQL, SQL |
+| **Mobile Development** | Android Development, Java, Android Studio |
+| **AI / Machine Learning** | Python, Machine Learning, Computer Vision, YOLO, AI Integration |
+| **Tools & Platforms** | Git, GitHub, Visual Studio Code, IntelliJ IDEA, Android Studio, Postman, MySQL Workbench |
+| **Desktop Development** | React, Python, C++ |
 
 ---
 
@@ -85,13 +90,6 @@
       <p>
         <a href="https://github.com/realtej/T.H.E.I.A">GitHub Repository</a>
       </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>Snake Species Identifier <sub><code>Experimental</code></sub></h3>
-      <p>Computer-vision experiment exploring machine-learning-based snake species identification in natural environments.</p>
-      <p><code>Python</code> · <code>Machine Learning</code> · <code>Computer Vision</code> · <code>YOLO</code></p>
     </td>
   </tr>
 </table>
