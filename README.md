@@ -4,8 +4,6 @@
   <br /><br />
 
   <img src="./assets/realtej-jagged.png" alt="REALTEJ" width="320" />
-  <br />
-  <h3>realtej&nbsp;<img src="./assets/verified-tick.png" width="20" align="absmiddle" alt="Verified" /></h3>
 
   <br /><br />
 
@@ -32,7 +30,7 @@ Just a curious mind with a keyboard, too many ideas, and an unhealthy habit of w
 
 I enjoy figuring out how things work, experimenting with technology, and turning random ideas into something real. From writing code and designing interfaces to exploring AI, automation, and connected hardware, I'm always chasing the next interesting problem.
 
-**T.H.E.I.A** — *A personal AI assistant.*
+<a href="https://github.com/realtej/T.H.E.I.A"><b>T.H.E.I.A</b></a> — <i>A personal AI assistant.</i>
 
 When I'm not buried in code, you'll probably find me exploring photography, watching films, messing around with filmmaking ideas, experimenting with 3D, or dreaming up worlds that could become games.
 
@@ -67,7 +65,7 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 
 <br />
 
-<table>
+<table width="100%">
   <tr>
     <td>
       <img src="./assets/caution-spider.png" width="22" align="absmiddle" alt="Caution Spider Badge" />
@@ -140,6 +138,8 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 </table>
 
 <br />
+
+---
 
 <div align="center">
   <p><i>"Talk is cheap. Show me the code."</i></p>
