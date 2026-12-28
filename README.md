@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-banner.jpg" alt="Pixel art night landscape" width="100%" />
+<img src="./assets/banner.jpg" alt="Profile banner" width="100%" />
 
 <br /><br />
 
@@ -8,14 +8,14 @@
 
 <p><b>Sarthak Bhujbal</b> · <code>@realtej</code> · Pune, India</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=687052&center=true&vCenter=true&width=550&lines=Computer+Engineering+Student;Aspiring+Full+Stack+Developer;Exploring+AI%2C+IoT+%26+Automation;Learning+by+Building" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=E0A96D&center=true&vCenter=true&width=550&lines=Computer+Engineering+Student;Aspiring+Full+Stack+Developer;Exploring+AI%2C+IoT+%26+Automation;Learning+by+Building" alt="Typing introduction" />
 
 <p>
   <a href="https://github.com/realtej">
-    <img src="https://img.shields.io/badge/GitHub-realtej-30332B?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-realtej-1C211E?style=flat-square&logo=github&logoColor=E0A96D" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Pune%2C%20Maharashtra-India-687052?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/JSPM%20Polytechnic-2024%E2%80%932027-B49A55?style=flat-square" alt="Education" />
+  <img src="https://img.shields.io/badge/Pune%2C%20Maharashtra-India-4B5E3C?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/JSPM%20Polytechnic-2024%E2%80%932027-A63A3A?style=flat-square" alt="Education" />
 </p>
 
 <p><i>Exploring ideas. Understanding systems. Building things that matter.</i></p>
@@ -100,7 +100,7 @@
 
 <div align="center">
   <a href="https://github.com/realtej">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=0d1117&color=B49A55&line=687052&point=B49A55&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=realtej&bg_color=0d1117&color=E0A96D&line=A63A3A&point=F2C57C&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
   </a>
 </div>
 
@@ -110,13 +110,13 @@
 
 <div align="center">
   <a href="https://github.com/realtej" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-30332B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-1C211E?style=for-the-badge&logo=github&logoColor=E0A96D" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/sarthakbhujbal" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-687052?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-4B5E3C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/tej_theysay" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-B49A55?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-A63A3A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 
   <br /><br />
