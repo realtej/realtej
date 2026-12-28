@@ -130,30 +130,11 @@ I don't want to just learn a bunch of technologies. I want to understand how the
 
 <br />
 
-<h3 align="center"><code>SYS://STICKER_ARCHIVE</code></h3>
+<h3 align="center">Sticker Archive</h3>
 
-<p align="center">
-  <sub><code>INDEX_v1.0 &nbsp;|&nbsp; DIR: /stickers &nbsp;|&nbsp; MODE: AUTO_SYNC &nbsp;|&nbsp; STATUS: ONLINE</code></sub>
-</p>
-
-<!-- STICKERS:START -->
-<table width="100%">
-  <tr>
-    <td width="25%" align="center" valign="middle">
-      <sub><code>[01]</code></sub><br /><br />
-      <img src="./stickers/01_spider_motif.svg" width="72" height="72" alt="01_SPIDER_MOTIF" /><br /><br />
-      <sub><code>01_SPIDER_MOTIF</code></sub>
-    </td>
-    <td width="25%" align="center" valign="middle">
-      <sub><code>[02]</code></sub><br /><br />
-      <img src="./stickers/02_airpods.png" width="72" height="72" alt="02_AIRPODS" /><br /><br />
-      <sub><code>02_AIRPODS</code></sub>
-    </td>
-    <td width="25%" align="center"><sub><code>[EMPTY]</code></sub></td>
-    <td width="25%" align="center"><sub><code>[EMPTY]</code></sub></td>
-  </tr>
-</table>
-<!-- STICKERS:END -->
+<div align="center">
+  <img src="./assets/sticker-deck.svg" alt="Sticker Archive" width="100%" />
+</div>
 
 <br />
 

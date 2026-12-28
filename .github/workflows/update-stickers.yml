@@ -19,58 +19,136 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Rebuild STICKER ARCHIVE grid in README.md
+      - name: Rebuild stacked sticker deck SVG
         run: |
           python3 - << 'EOF'
-          import os, re
+          import base64
+          import os
 
           sticker_dir = "stickers"
+          out_svg = "assets/sticker-deck.svg"
           exts = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
+          mime_map = {
+              ".png": "image/png",
+              ".jpg": "image/jpeg",
+              ".jpeg": "image/jpeg",
+              ".gif": "image/gif",
+              ".webp": "image/webp",
+              ".svg": "image/svg+xml",
+          }
+
           files = sorted(
               f for f in os.listdir(sticker_dir)
               if os.path.splitext(f)[1].lower() in exts
           )
 
-          cols = 4
-          if not files:
-              grid = '<table width="100%"><tr><td align="center"><sub><code>ARCHIVE EMPTY — DROP FILES INTO /stickers</code></sub></td></tr></table>'
-          else:
-              rows = []
-              for i in range(0, len(files), cols):
-                  chunk = files[i:i + cols]
-                  cells = []
-                  for j, fname in enumerate(chunk):
-                      idx = f"{i + j + 1:02d}"
-                      label = os.path.splitext(fname)[0].upper()
-                      cells.append(
-                          f'    <td width="25%" align="center" valign="middle">\n'
-                          f'      <sub><code>[{idx}]</code></sub><br /><br />\n'
-                          f'      <img src="./stickers/{fname}" width="72" height="72" alt="{label}" /><br /><br />\n'
-                          f'      <sub><code>{label}</code></sub>\n'
-                          f'    </td>'
-                      )
-                  while len(cells) < cols:
-                      cells.append('    <td width="25%" align="center"><sub><code>[EMPTY]</code></sub></td>')
-                  rows.append("  <tr>\n" + "\n".join(cells) + "\n  </tr>")
-              grid = '<table width="100%">\n' + "\n".join(rows) + "\n</table>"
+          n = len(files)
+          step_sec = 2.6
+          total_dur = max(n, 1) * step_sec
 
-          with open("README.md", "r", encoding="utf-8") as f:
-              content = f.read()
+          # Build one card group per sticker cycling smoothly through:
+          # Back-3 -> Back-2 -> Back-1 -> Front (Center) -> Outgoing -> Hidden
+          cards_svg = []
+          for idx, fname in enumerate(files):
+              ext = os.path.splitext(fname)[1].lower()
+              with open(os.path.join(sticker_dir, fname), "rb") as fp:
+                  b64 = base64.b64encode(fp.read()).decode("ascii")
+              data_uri = f"data:{mime_map[ext]};base64,{b64}"
 
-          pattern = r"<!-- STICKERS:START -->.*?<!-- STICKERS:END -->"
-          replacement = f"<!-- STICKERS:START -->\n{grid}\n<!-- STICKERS:END -->"
-          updated = re.sub(pattern, replacement, content, flags=re.DOTALL)
+              # Phase offset so card idx is front at t = idx * step_sec
+              begin_sec = -idx * step_sec
+              # KeyTimes for 1 full cycle of n cards (normalized 0..1)
+              # Front hold: 0.0 -> 0.7/n
+              # Exit right-back: 0.7/n -> 1.0/n
+              # Wait hidden/back: 1.0/n -> (n-1)/n
+              # Rise from Back-1 to Front: (n-1)/n -> 1.0
+              f_hold = round(0.68 / n, 4)
+              f_exit = round(1.00 / n, 4)
+              f_back = round((n - 1.0) / n, 4)
+              f_rise = round((n - 0.32) / n, 4)
 
-          with open("README.md", "w", encoding="utf-8") as f:
-              f.write(updated)
+              if n == 1:
+                  cards_svg.append(
+                      f'  <g transform="translate(430, 160)">\n'
+                      f'    <rect x="-105" y="-115" width="210" height="230" rx="8" fill="#0D0D10" stroke="#27272A" stroke-width="1.5" />\n'
+                      f'    <rect x="-105" y="-115" width="210" height="3" rx="1.5" fill="#8B1E24" />\n'
+                      f'    <image x="-78" y="-82" width="156" height="156" href="{data_uri}" preserveAspectRatio="xMidYMid meet" />\n'
+                      f'  </g>'
+                  )
+              else:
+                  kt = f"0; {f_hold}; {f_exit}; {f_back}; {f_rise}; 1"
+                  tx_vals = "430,160; 430,160; 510,174; 468,172; 452,166; 430,160"
+                  sc_vals = "1; 1; 0.86; 0.88; 0.94; 1"
+                  op_vals = "1; 1; 0; 0; 0.65; 1"
+                  cards_svg.append(
+                      f'  <g opacity="0">\n'
+                      f'    <animate attributeName="opacity" values="{op_vals}" keyTimes="{kt}" dur="{total_dur:.2f}s" begin="{begin_sec:.2f}s" repeatCount="indefinite" />\n'
+                      f'    <animateTransform attributeName="transform" type="translate" values="{tx_vals}" keyTimes="{kt}" dur="{total_dur:.2f}s" begin="{begin_sec:.2f}s" repeatCount="indefinite" />\n'
+                      f'    <g>\n'
+                      f'      <animateTransform attributeName="transform" type="scale" values="{sc_vals}" keyTimes="{kt}" dur="{total_dur:.2f}s" begin="{begin_sec:.2f}s" repeatCount="indefinite" />\n'
+                      f'      <rect x="-105" y="-115" width="210" height="230" rx="8" fill="#0D0D10" stroke="#27272A" stroke-width="1.5" />\n'
+                      f'      <rect x="-105" y="-115" width="210" height="3" rx="1.5" fill="#8B1E24" />\n'
+                      f'      <image x="-78" y="-82" width="156" height="156" href="{data_uri}" preserveAspectRatio="xMidYMid meet" />\n'
+                      f'    </g>\n'
+                      f'  </g>'
+                  )
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 860 320" width="100%" height="320">
+  <defs>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Subtle Depth Stack Behind Main Card -->
+  <g transform="translate(476, 178) scale(0.84)" opacity="0.45">
+    <rect x="-105" y="-115" width="210" height="230" rx="8" fill="#09090B" stroke="#27272A" stroke-width="1.5" />
+  </g>
+  <g transform="translate(460, 171) scale(0.90)" opacity="0.68">
+    <rect x="-105" y="-115" width="210" height="230" rx="8" fill="#0B0B0E" stroke="#27272A" stroke-width="1.5" />
+  </g>
+  <g transform="translate(445, 165) scale(0.95)" opacity="0.88">
+    <rect x="-105" y="-115" width="210" height="230" rx="8" fill="#0D0D10" stroke="#27272A" stroke-width="1.5" />
+  </g>
+
+  <!-- Cycling Transparent Sticker Cards -->
+  <g filter="url(#cardShadow)">
+{chr(10).join(cards_svg)}
+  </g>
+
+  <!-- Pixel-Art Left Arrow (<) -->
+  <g transform="translate(155, 140)" fill="#E4E4E7">
+    <rect x="20" y="0" width="6" height="6" />
+    <rect x="14" y="6" width="6" height="6" />
+    <rect x="8" y="12" width="6" height="6" />
+    <rect x="2" y="18" width="6" height="6" fill="#8B1E24" />
+    <rect x="8" y="24" width="6" height="6" />
+    <rect x="14" y="30" width="6" height="6" />
+    <rect x="20" y="36" width="6" height="6" />
+  </g>
+
+  <!-- Pixel-Art Right Arrow (>) -->
+  <g transform="translate(675, 140)" fill="#E4E4E7">
+    <rect x="2" y="0" width="6" height="6" />
+    <rect x="8" y="6" width="6" height="6" />
+    <rect x="14" y="12" width="6" height="6" />
+    <rect x="20" y="18" width="6" height="6" fill="#8B1E24" />
+    <rect x="14" y="24" width="6" height="6" />
+    <rect x="8" y="30" width="6" height="6" />
+    <rect x="2" y="36" width="6" height="6" />
+  </g>
+</svg>
+'''
+          with open(out_svg, "w", encoding="utf-8") as f:
+              f.write(svg)
           EOF
 
-      - name: Commit and push updated README.md
+      - name: Commit and push updated sticker deck
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add assets/sticker-deck.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update STICKER ARCHIVE index [skip ci]"
+            git commit -m "chore: rebuild sticker deck SVG [skip ci]"
             git push
           fi
