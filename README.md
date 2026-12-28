@@ -65,13 +65,16 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
 
 <table>
   <tr>
-    <td>
+    <td width="58%" valign="middle">
       <img src="./assets/caution-spider.png" width="22" align="absmiddle" alt="Caution Spider Badge" />
       <b>&nbsp;Caution</b>
       <br /><br />
       <i>"I sense a bug in the vicinity."</i>
       <br />
       <sub>Code is never finished, it only gets better — built with curiosity, systems thinking, and persistence.</sub>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/noir-cube.gif" alt="Spider-Man Noir solving Rubik's Cube" width="100%" />
     </td>
   </tr>
 </table>
@@ -130,8 +133,6 @@ When I'm not buried in code, you'll probably find me exploring photography, watc
       </p>
     </td>
     <td width="44%" valign="middle" align="center">
-      <img src="./assets/noir-cube.gif" alt="Spider-Man Noir Rubik's Cube" width="100%" />
-      <br /><br />
       <img src="https://streak-stats.demolab.com?user=realtej&theme=dark&background=050505&border=18181B&stroke=18181B&ring=7F1D1D&fire=991B1B&currStreakLabel=9CA3AF&sideLabels=71717A&dates=52525B&sideNums=D4D4D8&currStreakNum=E5E7EB" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
