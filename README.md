@@ -81,54 +81,53 @@ I don't want to just learn a bunch of technologies. I want to understand how the
 
 <br />
 
-<table>
-  <tr>
-    <td width="56%" valign="top" align="center">
-      <h3>My Tech Stack</h3>
-      <br />
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=java&theme=dark" width="42" height="42" alt="Java" title="Java" />
-        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="42" height="42" alt="JavaScript" title="JavaScript" />
-        <img src="https://skillicons.dev/icons?i=py&theme=dark" width="42" height="42" alt="Python" title="Python" />
-        <img src="https://skillicons.dev/icons?i=c&theme=dark" width="42" height="42" alt="C" title="C" />
-        <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="42" height="42" alt="C++" title="C++" />
-        <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="42" height="42" alt="Kotlin" title="Kotlin" />
-        <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="42" height="42" alt="TypeScript" title="TypeScript" />
-        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="42" height="42" alt="HTML5" title="HTML5" />
-        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="42" height="42" alt="CSS3" title="CSS3" />
-        <img src="https://skillicons.dev/icons?i=react&theme=dark" width="42" height="42" alt="React.js" title="React.js" />
-        <img src="https://skillicons.dev/icons?i=angular&theme=dark" width="42" height="42" alt="Angular" title="Angular" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="42" height="42" alt="AngularJS" title="AngularJS" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" width="42" height="42" alt="Jetpack Compose" title="Jetpack Compose" />
-        <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="42" height="42" alt="Spring Boot" title="Spring Boot" />
-        <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="42" height="42" alt="Node.js" title="Node.js" />
-        <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="42" height="42" alt="MySQL" title="MySQL" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="42" height="42" alt="SQL" title="SQL" />
-        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="42" height="42" alt="Visual Studio Code" title="Visual Studio Code" />
-        <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" width="42" height="42" alt="Visual Studio 2022" title="Visual Studio 2022" />
-        <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="42" height="42" alt="Android Studio" title="Android Studio" />
-        <img src="https://skillicons.dev/icons?i=idea&theme=dark" width="42" height="42" alt="IntelliJ IDEA" title="IntelliJ IDEA" />
-        <img src="https://skillicons.dev/icons?i=git&theme=dark" width="42" height="42" alt="Git" title="Git" />
-        <img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub" title="GitHub" />
-        <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="42" height="42" alt="Postman" title="Postman" />
-        <img src="https://skillicons.dev/icons?i=maven&theme=dark" width="42" height="42" alt="Maven" title="Maven" />
-        <img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="42" height="42" alt="Gradle" title="Gradle" />
-        <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="42" height="42" alt="Vite" title="Vite" />
-        <img src="https://skillicons.dev/icons?i=npm&theme=dark" width="42" height="42" alt="npm" title="npm" />
-        <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="42" height="42" alt="Figma" title="Figma" />
-        <img src="https://cdn.simpleicons.org/diagramsdotnet/A1A1AA" width="42" height="42" alt="Draw.io" title="Draw.io" />
-        <img src="https://skillicons.dev/icons?i=unreal&theme=dark" width="42" height="42" alt="Unreal Engine" title="Unreal Engine" />
-        <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="42" height="42" alt="Unity" title="Unity" />
-        <img src="https://skillicons.dev/icons?i=blender&theme=dark" width="42" height="42" alt="Blender" title="Blender" />
-      </p>
-    </td>
-    <td width="44%" valign="middle" align="center">
-      <img src="./assets/account-stats.svg" width="100%" alt="Account Overview" />
-      <br />
-      <img src="https://streak-stats.demolab.com?user=realtej&background=00000000&hide_border=true&stroke=27272A&ring=8B1E24&fire=E4E4E7&currStreakLabel=8B1E24&sideLabels=A1A1AA&dates=71717A&sideNums=E4E4E7&currStreakNum=FFFFFF" width="100%" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+<h3 align="center">My Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="42" height="42" alt="Java" title="Java" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="42" height="42" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="42" height="42" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" width="42" height="42" alt="C" title="C" />
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="42" height="42" alt="C++" title="C++" />
+  <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="42" height="42" alt="Kotlin" title="Kotlin" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="42" height="42" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="42" height="42" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="42" height="42" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="42" height="42" alt="React.js" title="React.js" />
+  <img src="https://skillicons.dev/icons?i=angular&theme=dark" width="42" height="42" alt="Angular" title="Angular" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="42" height="42" alt="AngularJS" title="AngularJS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" width="42" height="42" alt="Jetpack Compose" title="Jetpack Compose" />
+  <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="42" height="42" alt="Spring Boot" title="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="42" height="42" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="42" height="42" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="42" height="42" alt="SQL" title="SQL" />
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="42" height="42" alt="Visual Studio Code" title="Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" width="42" height="42" alt="Visual Studio 2022" title="Visual Studio 2022" />
+  <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="42" height="42" alt="Android Studio" title="Android Studio" />
+  <img src="https://skillicons.dev/icons?i=idea&theme=dark" width="42" height="42" alt="IntelliJ IDEA" title="IntelliJ IDEA" />
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="42" height="42" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="42" height="42" alt="Postman" title="Postman" />
+  <img src="https://skillicons.dev/icons?i=maven&theme=dark" width="42" height="42" alt="Maven" title="Maven" />
+  <img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="42" height="42" alt="Gradle" title="Gradle" />
+  <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="42" height="42" alt="Vite" title="Vite" />
+  <img src="https://skillicons.dev/icons?i=npm&theme=dark" width="42" height="42" alt="npm" title="npm" />
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="42" height="42" alt="Figma" title="Figma" />
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/A1A1AA" width="42" height="42" alt="Draw.io" title="Draw.io" />
+  <img src="https://skillicons.dev/icons?i=unreal&theme=dark" width="42" height="42" alt="Unreal Engine" title="Unreal Engine" />
+  <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="42" height="42" alt="Unity" title="Unity" />
+  <img src="https://skillicons.dev/icons?i=blender&theme=dark" width="42" height="42" alt="Blender" title="Blender" />
+</p>
+
+<br />
+
+<h3 align="center">Account Overview</h3>
+
+<div align="center">
+  <img src="./assets/account-stats.svg" width="460" alt="Account Overview" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=realtej&background=00000000&hide_border=true&stroke=27272A&ring=8B1E24&fire=E4E4E7&currStreakLabel=8B1E24&sideLabels=A1A1AA&dates=71717A&sideNums=E4E4E7&currStreakNum=FFFFFF" width="460" alt="GitHub Streak" />
+</div>
 
 <br />
 
